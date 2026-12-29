@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+  command = "echo 'Ready'"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[headers]]
+  for = "/israelx-config.json"
+  [headers.values]
+    Cache-Control = "no-store, max-age=0"
